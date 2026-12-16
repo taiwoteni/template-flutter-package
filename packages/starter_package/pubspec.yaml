@@ -1,0 +1,16 @@
+name: starter_package
+description: >-
+  A starter Dart package from template-flutter-package: exponential backoff with jitter.
+  Replace this with one sentence about what the package does.
+version: 0.1.0
+repository: https://github.com/taiwoteni/template-flutter-package
+issue_tracker: https://github.com/taiwoteni/template-flutter-package/issues
+
+environment:
+  sdk: ^3.14.3
+
+resolution: workspace
+
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.34.0

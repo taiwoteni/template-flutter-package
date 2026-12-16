@@ -1,0 +1,11 @@
+# The Dart workspace: the published package and the server resolve together, with one
+# lockfile. The Flutter example app is outside it, so the server image builds with plain Dart.
+name: workspace
+publish_to: none
+
+environment:
+  sdk: ^3.14.3
+
+workspace:
+  - packages/starter_package
+  - server

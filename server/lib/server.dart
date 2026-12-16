@@ -1,0 +1,5 @@
+/// The reference server: a shelf handler that the binary serves and the tests call directly.
+library;
+
+export 'src/app.dart';
+export 'src/health.dart';
